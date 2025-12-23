@@ -1,2 +1,4 @@
-# Some-samsung-stuff-i-guess
-I will add some cool-looking files to this repository whenever I find 'em. 
+Hello. I would like to note that most (and probably all) of these files are owned by Samsung. I am not involved in the making of ANY of these files, This is simply a archive for future people to see.
+
+All copyright of these files belongs to Samsung.
+
